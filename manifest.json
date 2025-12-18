@@ -1,0 +1,7 @@
+{
+  "name": "FakeDeafen",
+  "description": "Creates a fake deafen button that does nothing while keeping the real functionality hidden.",
+  "version": "1.2.0",
+  "author": "Harry Uchiha (vvoh)",
+  "main": "FakeDeafen.js"
+}
